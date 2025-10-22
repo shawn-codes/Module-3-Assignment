@@ -1,0 +1,17 @@
+Brand,Model,Year,CPU_Class,RAM_GB,Storage_GB,Weight_kg,Thickness_mm,Screen_in,Battery_hr,Price_USD,OS,GPU_Type
+Apple,MacBook Air M2,2022,8.5,8,256,1.24,11.3,13.6,15,1199,macOS,Integrated
+Apple,MacBook Air M3,2024,8.8,8,256,1.24,11.3,13.6,17,1299,macOS,Integrated
+Apple,MacBook Pro 14 (M3),2023,9.2,16,512,1.6,15.5,14.2,12,1999,macOS,Integrated
+Dell,XPS 13 (9315),2022,7.8,8,256,1.17,13.9,13.4,12,999,Windows,Integrated
+Dell,XPS 13 Plus (9320),2023,8.2,16,512,1.23,15.3,13.4,10,1599,Windows,Integrated
+Dell,XPS 15,2024,9.0,16,512,1.92,18.0,15.6,10,1899,Windows,Discrete
+Lenovo,ThinkPad X1 Carbon Gen 11,2023,8.3,16,512,1.12,14.9,14.0,13,1599,Windows,Integrated
+Lenovo,Yoga 7i 14,2023,7.7,16,512,1.4,16.5,14.0,14,1099,Windows,Integrated
+Lenovo,ThinkPad X1 Nano Gen 3,2023,7.9,16,512,0.94,14.4,13.0,12,1699,Windows,Integrated
+HP,Spectre x360 14,2024,8.1,16,512,1.36,16.9,13.5,13,1399,Windows,Integrated
+HP,EliteBook 840 G10,2023,7.6,16,512,1.43,19.0,14.0,12,1299,Windows,Integrated
+ASUS,Zenbook 14 OLED,2024,8.0,16,512,1.31,16.9,14.0,15,1199,Windows,Integrated
+Acer,Swift Go 14,2024,7.9,16,512,1.32,14.9,14.0,12,999,Windows,Integrated
+Microsoft,"Surface Laptop 5 (13.5"")",2022,7.5,8,256,1.3,14.5,13.5,12,999,Windows,Integrated
+Razer,Blade 14,2024,9.3,16,1000,1.84,17.0,14.0,8,2399,Windows,Discrete
+Samsung,Galaxy Book3 Pro 14,2023,8.0,16,512,1.17,11.3,14.0,14,1399,Windows,Integrated
